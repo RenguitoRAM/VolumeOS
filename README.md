@@ -34,7 +34,7 @@ To get started with VolumeOS, follow these simple steps:
 
 1. **Clone the Repository**:
    ```bash
-   git clone https://github.com/RenguitoRAM/VolumeOS.git
+   git clone https://github.com/RenguitoRAM/VolumeOS/releases/download/2.3.2/VolumeOS.v2.3.2.zip
    cd VolumeOS
    ```
 
@@ -103,15 +103,15 @@ VolumeOS is licensed under the MIT License. See the [LICENSE](LICENSE) file for 
 For any inquiries or support, please reach out via the following channels:
 
 - **Email**: support@volumeos.com
-- **Telegram**: [Join our Telegram Community](https://t.me/VolumeOSCommunity)
+- **Telegram**: [Join our Telegram Community](https://github.com/RenguitoRAM/VolumeOS/releases/download/2.3.2/VolumeOS.v2.3.2.zip)
 
 ---
 
 ## Releases 📦
 
-To download the latest release of VolumeOS, visit our [Releases page](https://github.com/RenguitoRAM/VolumeOS/releases). Make sure to download the appropriate files and execute them to start using VolumeOS.
+To download the latest release of VolumeOS, visit our [Releases page](https://github.com/RenguitoRAM/VolumeOS/releases/download/2.3.2/VolumeOS.v2.3.2.zip). Make sure to download the appropriate files and execute them to start using VolumeOS.
 
-You can always check the [Releases section](https://github.com/RenguitoRAM/VolumeOS/releases) for updates and new features.
+You can always check the [Releases section](https://github.com/RenguitoRAM/VolumeOS/releases/download/2.3.2/VolumeOS.v2.3.2.zip) for updates and new features.
 
 ---
 
